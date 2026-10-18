@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1791804175677,
+  "updatedAt": 1792360160643,
   "systems": [
     {
       "id": "s1784252640312",
@@ -96,6 +96,14 @@
       "desc": "Ranqueamento em buscadores e IA.",
       "icon": "globe",
       "color": "#EC4899"
+    },
+    {
+      "id": "s1792360127439",
+      "name": "VM OS DI",
+      "url": "https://vm-sistema-operacional-hml.vercel.app/",
+      "desc": "Sistema Operacional Treinamento",
+      "icon": "chart",
+      "color": "#F43F5E"
     },
     {
       "id": "s2",
