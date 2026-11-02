@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1792360160643,
+  "updatedAt": 1793611282516,
   "systems": [
     {
       "id": "s1784252640312",
@@ -34,12 +34,12 @@
       "color": "#5B8DEF"
     },
     {
-      "id": "s1789914923107",
-      "name": "News e Postagens VM",
-      "url": "https://post-vendamais.vercel.app/",
-      "desc": "Newsletter e postagens semanais da VendaMais",
+      "id": "s1793611211128",
+      "name": "VM Stúdio",
+      "url": "https://News e postagens semansi",
+      "desc": "",
       "icon": "megaphone",
-      "color": "#FF6B4A"
+      "color": "#F43F5E"
     },
     {
       "id": "s1791588366323",
@@ -50,6 +50,14 @@
       "color": "#6366F1"
     },
     {
+      "id": "s1789914923107",
+      "name": "News e Postagens VM",
+      "url": "https://post-vendamais.vercel.app/",
+      "desc": "Newsletter e postagens semanais da VendaMais",
+      "icon": "megaphone",
+      "color": "#FF6B4A"
+    },
+    {
       "id": "s1788604786386",
       "name": "VentureGTM OS",
       "url": "https://venturegtm-os.vercel.app/",
@@ -58,20 +66,20 @@
       "color": "#F43F5E"
     },
     {
-      "id": "s5",
-      "name": "Revenue Intelligence",
-      "url": "https://revenue-intelligence-vendamais.vercel.app/",
-      "desc": "Análise de receita e previsibilidade.",
-      "icon": "chart",
-      "color": "#06B6D4"
-    },
-    {
       "id": "s1787130925425",
       "name": "Sales Train Voice",
       "url": "https://vendamais.com.br/salestrain/app/login",
       "desc": "Ferramenta de simulação de vendas",
       "icon": "megaphone",
       "color": "#A855F7"
+    },
+    {
+      "id": "s5",
+      "name": "Revenue Intelligence",
+      "url": "https://revenue-intelligence-vendamais.vercel.app/",
+      "desc": "Análise de receita e previsibilidade.",
+      "icon": "chart",
+      "color": "#06B6D4"
     },
     {
       "id": "s1791804102645",
