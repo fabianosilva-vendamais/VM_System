@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1793611282516,
+  "updatedAt": 1793611287852,
   "systems": [
     {
       "id": "s1784252640312",
@@ -74,20 +74,20 @@
       "color": "#A855F7"
     },
     {
-      "id": "s5",
-      "name": "Revenue Intelligence",
-      "url": "https://revenue-intelligence-vendamais.vercel.app/",
-      "desc": "Análise de receita e previsibilidade.",
-      "icon": "chart",
-      "color": "#06B6D4"
-    },
-    {
       "id": "s1791804102645",
       "name": "SalesTrain LAB",
       "url": "https://salestrain-lab.vercel.app/salestrain/app/super",
       "desc": "Laboratório de teste do SalesTrain",
       "icon": "bolt",
       "color": "#F43F5E"
+    },
+    {
+      "id": "s5",
+      "name": "Revenue Intelligence",
+      "url": "https://revenue-intelligence-vendamais.vercel.app/",
+      "desc": "Análise de receita e previsibilidade.",
+      "icon": "chart",
+      "color": "#06B6D4"
     },
     {
       "id": "s1784493841267",
