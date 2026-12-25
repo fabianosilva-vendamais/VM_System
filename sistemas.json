@@ -1,165 +1,37 @@
 {
-  "updatedAt": 1793611287852,
+  "updatedAt": 1798235568041,
   "systems": [
     {
       "id": "s1784252640312",
-      "name": "Gestão de Carteira VM",
+      "name": "Gestão Comercial VM",
       "url": "https://gestao-carteira-vendamais.vercel.app/commercial-os-v3.html",
-      "desc": "BI Carteira VendaMais",
+      "desc": "Carteira, metas e previsão de vendas.",
       "icon": "chart",
-      "color": "#10B981"
-    },
-    {
-      "id": "s4",
-      "name": "Radar Comercial",
-      "url": "https://radar.partnersvendamais.com.br/",
-      "desc": "Monitoramento de oportunidades comerciais.",
-      "icon": "radar",
-      "color": "#10B981"
-    },
-    {
-      "id": "s1783824228919",
-      "name": "Radar Contatos",
-      "url": "https://radar-contatos.vercel.app/",
-      "desc": "Análise se a pessoa continua na empresa ou não.",
-      "icon": "search",
-      "color": "#64748B"
-    },
-    {
-      "id": "s3",
-      "name": "Comitê Estratégico",
-      "url": "https://diretor-estrategico-chat.vercel.app/",
-      "desc": "Chat de apoio à decisão da diretoria.",
-      "icon": "compass",
-      "color": "#5B8DEF"
-    },
-    {
-      "id": "s1793611211128",
-      "name": "VM Stúdio",
-      "url": "https://News e postagens semansi",
-      "desc": "",
-      "icon": "megaphone",
-      "color": "#F43F5E"
-    },
-    {
-      "id": "s1791588366323",
-      "name": "Radar Licitações",
-      "url": "https://radar-compras-vendamais.vercel.app/",
-      "desc": "Busca de licitações para a VM",
-      "icon": "radar",
-      "color": "#6366F1"
+      "color": "#078B76"
     },
     {
       "id": "s1789914923107",
-      "name": "News e Postagens VM",
+      "name": "VM Estúdio",
       "url": "https://post-vendamais.vercel.app/",
-      "desc": "Newsletter e postagens semanais da VendaMais",
+      "desc": "Newsletter, postagens e vídeos.",
       "icon": "megaphone",
-      "color": "#FF6B4A"
+      "color": "#EA653B"
     },
     {
-      "id": "s1788604786386",
-      "name": "VentureGTM OS",
-      "url": "https://venturegtm-os.vercel.app/",
-      "desc": "Go To Market",
-      "icon": "rocket",
-      "color": "#F43F5E"
+      "id": "s1791588366323",
+      "name": "Radar de Licitações",
+      "url": "https://radar-compras-vendamais.vercel.app/",
+      "desc": "Editais, prazos e credenciamentos.",
+      "icon": "radar",
+      "color": "#4263DF"
     },
     {
       "id": "s1787130925425",
-      "name": "Sales Train Voice",
+      "name": "SalesTrain Voice",
       "url": "https://vendamais.com.br/salestrain/app/login",
-      "desc": "Ferramenta de simulação de vendas",
-      "icon": "megaphone",
-      "color": "#A855F7"
-    },
-    {
-      "id": "s1791804102645",
-      "name": "SalesTrain LAB",
-      "url": "https://salestrain-lab.vercel.app/salestrain/app/super",
-      "desc": "Laboratório de teste do SalesTrain",
-      "icon": "bolt",
-      "color": "#F43F5E"
-    },
-    {
-      "id": "s5",
-      "name": "Revenue Intelligence",
-      "url": "https://revenue-intelligence-vendamais.vercel.app/",
-      "desc": "Análise de receita e previsibilidade.",
-      "icon": "chart",
-      "color": "#06B6D4"
-    },
-    {
-      "id": "s1784493841267",
-      "name": "VM Pricing",
-      "url": "https://vm-pricing-intelligence.vercel.app/",
-      "desc": "Cálculo de preços de propostas",
-      "icon": "chart",
-      "color": "#22C55E"
-    },
-    {
-      "id": "s7",
-      "name": "Radar AEO/GEO",
-      "url": "https://radar-geo-venda-mais.vercel.app/",
-      "desc": "Ranqueamento em buscadores e IA.",
-      "icon": "globe",
-      "color": "#EC4899"
-    },
-    {
-      "id": "s1792360127439",
-      "name": "VM OS DI",
-      "url": "https://vm-sistema-operacional-hml.vercel.app/",
-      "desc": "Sistema Operacional Treinamento",
-      "icon": "chart",
-      "color": "#F43F5E"
-    },
-    {
-      "id": "s2",
-      "name": "VendaMais Creative OS",
-      "url": "https://vendamais-creative-os-km3l.vercel.app/",
-      "desc": "Sistema operacional criativo da VendaMais.",
-      "icon": "palette",
-      "color": "#A855F7"
-    },
-    {
-      "id": "s1",
-      "name": "Agência de Marketing",
-      "url": "https://marketing-vm.vercel.app/",
-      "desc": "Campanhas, conteúdo e gestão de marketing.",
-      "icon": "megaphone",
-      "color": "#FF6B4A"
-    },
-    {
-      "id": "s1783728173189",
-      "name": "Sistema de Solicitação para MKT",
-      "url": "https://solicitacoes.partnersvendamais.com.br/",
-      "desc": "Pedidos MKT VendaMais",
-      "icon": "megaphone",
-      "color": "#F43F5E"
-    },
-    {
-      "id": "s6",
-      "name": "Whale Hunting",
-      "url": "https://whale-hunting-campaign-builder.vercel.app/",
-      "desc": "Prospecção de grandes contas.",
-      "icon": "target",
-      "color": "#F59E0B"
-    },
-    {
-      "id": "s1786703256656",
-      "name": "Radar de Crescimento",
-      "url": "https://radar-crescimento-comercial-cegente.vercel.app/",
-      "desc": "VM / CEGENTE",
-      "icon": "target",
-      "color": "#5B8DEF"
-    },
-    {
-      "id": "s1789157117986",
-      "name": "VendaMais Ads Intelligence",
-      "url": "https://vendamais-ads-intelligence.vercel.app/",
-      "desc": "Dashboard Google Ads",
-      "icon": "chart",
-      "color": "#22C55E"
+      "desc": "Simulações de vendas por voz.",
+      "icon": "mic",
+      "color": "#8949D6"
     }
   ]
 }
