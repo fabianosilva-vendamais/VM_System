@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798235568041,
+  "updatedAt": 1798547050351,
   "systems": [
     {
       "id": "s1784252640312",
@@ -8,6 +8,14 @@
       "desc": "Carteira, metas e previsão de vendas.",
       "icon": "chart",
       "color": "#078B76"
+    },
+    {
+      "id": "s1798547050351",
+      "name": "Agentes do Caetano",
+      "url": "https://gestao-carteira-vendamais.vercel.app/commercial-os-v3.html?env=caetano#agentes",
+      "desc": "Enxame de IA, aprovações e agendamentos.",
+      "icon": "users",
+      "color": "#1457B0"
     },
     {
       "id": "s1789914923107",
